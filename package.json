@@ -1,0 +1,9 @@
+{
+  "name": "toto-miniapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Toto Trade Telegram mini app (static site for Vercel)",
+  "scripts": {
+    "dev": "npx serve public -l 3000"
+  }
+}
